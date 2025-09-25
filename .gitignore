@@ -11,7 +11,7 @@
 *.idea
 *.toc
 *.html
-*.txt
+warn-CompatibilityPredictor.txt
 *.pyz
 *.pkg 
 *.exe 
